@@ -30,11 +30,11 @@ Then update your system
 `sudo apt-get update`  
 `sudo apt-get upgrade`
 
-## 1 Hotspot wifi  
+## 1 Hotspot Wifi  
+[Wiki of the Hotspot Wifi](https://github.com/msim0n/Pi-HoneyHotspot/wiki/Hotspot-wifi)
+
+## 2 Fake Wifi Portal  
 
 
-## 2 fake Wifi portal  
-
-
-## 3 Hotspot wifi  
+## 3 Hnoeypot
 
