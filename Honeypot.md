@@ -1,0 +1,1 @@
+We'll describe how we collect the credential and information relevant.
